@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 300;
+  background: #020c1a;
+  color: white;
+}
+
+.background {
+  background: 
+    linear-gradient(to bottom, transparent 40%, rgba(2, 12, 26, 0.95) 70%, #020c1a),
+    radial-gradient(circle at 30% 70%, #0a2a45 0%, #051a30 40%, #020c1a 100%);
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+  position: relative;
+  box-shadow: 0 50px 50px #020c1a;
+}
+
+h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  z-index: 100;
+  font-family: 'Arial', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5rem;
+  font-size: 3rem;
+  color: #e0f7fa;
+  text-shadow: 0 0 10px #00bcd4, 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Layer 1 - Light rays effect */
+.layer-1 {
+  background-image: 
+    linear-gradient(to bottom, transparent 50%, rgba(2, 12, 26, 0.85) 70%, #020c1a),
+    radial-gradient(circle at 20% 80%, transparent 50%, rgba(0, 188, 212, 0.1) 80%, transparent 100%);
+  z-index: 70;
+}
+
+/* Layer 2 - Bubbles effect */
+.layer-2 {
+  background-image: 
+    linear-gradient(to bottom, transparent 30%, rgba(2, 12, 26, 0.9) 80%, #020c1a),
+    radial-gradient(circle at 60% 20%, rgba(255, 255, 255, 0.1) 2%, transparent 4%),
+    radial-gradient(circle at 80% 40%, rgba(255, 255, 255, 0.1) 1%, transparent 3%),
+    radial-gradient(circle at 40% 60%, rgba(255, 255, 255, 0.1) 3%, transparent 5%);
+  background-size: 100% 100%, 200px 200px, 150px 150px, 180px 180px;
+  z-index: 80;
+}
+
+/* Layer 3 - Deep ocean pattern */
+.layer-3 {
+  background-image: 
+    linear-gradient(to bottom, transparent 60%, rgba(2, 12, 26, 0.85), #020c1a),
+    radial-gradient(circle at 70% 30%, #0a3d62 0%, transparent 50%),
+    radial-gradient(circle at 30% 50%, #076585 0%, transparent 50%);
+  z-index: 90;
+}
+
+.content {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  position: relative;
+  background: 
+    linear-gradient(45deg, #0a2a45 0%, #051a30 50%, #020c1a 100%);
+  background-attachment: fixed;
+}
+
+.text {
+  padding: 4rem 10rem 20rem 40rem;
+  background: rgba(2, 12, 26, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.coral {
+  background: 
+    linear-gradient(45deg, transparent 70%, #0a3d62 100%);
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  -webkit-transform: scaleX(-1);
+  transform: scaleX(-1);
+  opacity: 0.3;
+}
+
+.marine-life {
+  position: absolute;
+  z-index: 1000;
+  font-size: 3rem;
+  filter: drop-shadow(0 0 8px rgba(0, 188, 212, 0.7));
+  text-shadow: 0 0 10px #00bcd4;
+}
+
+.fish-1 {
+  left: 15%;
+  top: 50%;
+}
+
+.fish-2 {
+  left: 25%;
+  top: 30%;
+  transform: scaleX(-1);
+}
+
+.fish-3 {
+  left: 12%;
+  bottom: 20%;
+}
+
+.fish-4 {
+  bottom: 10%;
+  left: 35%;
+  transform: scaleX(-1);
+}
+
+.fish-5 {
+  bottom: 5%;
+  left: 8%;
+}
+
+.fish-6 {
+  bottom: 30%;
+  left: 22%;
+  transform: scaleX(-1);
+}
+
+.fish-7 {
+  bottom: 35%;
+  left: 18%;
+}
+
+.fish-8 {
+  bottom: 25%;
+  left: 28%;
+  transform: scaleX(-1);
+}
+
+.fish-9 {
+  bottom: 35%;
+  left: 32%;
+}
+
+@media only screen and (max-width: 1200px) {
+  h1 {
+    font-size: 2rem;
+    letter-spacing: 0.1rem;
+    text-align: center;
+  }
+  .marine-life, .coral {
+    display: none;
+  }
+  .text {
+    padding: 0 3rem 5rem 3rem;
+    background: rgba(2, 12, 26, 0.9);
+  }
+}

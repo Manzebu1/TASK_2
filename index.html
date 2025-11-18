@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Depths Exploration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="background">
+      <h1>Ocean Depths</h1>
+      <div class="layer layer-1"></div>
+      <div class="layer layer-2"></div>
+      <div class="layer layer-3"></div>
+    </div>
+    <div class="content">
+      <div class="text">
+        <p>Dive into the mysterious world beneath the waves. The ocean covers more than 70% of our planet, yet over 80% of this vast underwater realm remains unexplored and unmapped.</p>
+        <p>Marine life thrives in the most extreme conditions, from the sunlit surface waters to the crushing pressures of the abyssal zone.</p>
+        <p>Current exploration missions are discovering new species at an unprecedented rate. From giant squid to thermal vent communities, the ocean continues to surprise and inspire.</p>
+        <p>Protecting this fragile ecosystem is crucial for our planet's health and future generations.</p>
+      </div>
+      <!-- Fish elements will be positioned via CSS -->
+      <div class="marine-life fish-1">🐠</div>
+      <div class="marine-life fish-2">🐡</div>
+      <div class="marine-life fish-3">🐟</div>
+      <div class="marine-life fish-4">🦈</div>
+      <div class="marine-life fish-5">🐠</div>
+      <div class="marine-life fish-6">🐡</div>
+      <div class="marine-life fish-7">🐟</div>
+      <div class="marine-life fish-8">🦈</div>
+      <div class="marine-life fish-9">🐠</div>
+      <div class="coral"></div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $(window).bind('scroll',function(e){
+      parallaxScroll();
+    });
+
+    function parallaxScroll(){
+      var scrolled = $(window).scrollTop(); 
+      $('.layer-1').css('top',(0-(scrolled*.25))+'px');
+      $('.layer-2').css('top',(0-(scrolled*.5))+'px');
+      $('.layer-3').css('top',(0-(scrolled*.75))+'px');
+      $('.fish-1').css('top',(400-(scrolled*.8))+'px');
+      $('.fish-2').css('top',(200-(scrolled*.6))+'px');
+      $('.fish-3').css('top',(500-(scrolled*.4))+'px'); 
+      $('.fish-4').css('top',(600-(scrolled*.5))+'px'); 
+      $('.fish-5').css('top',(600-(scrolled*.7))+'px'); 
+      $('.fish-6').css('top',(400-(scrolled*.7))+'px'); 
+      $('.fish-7').css('top',(600-(scrolled*.5))+'px'); 
+      $('.fish-8').css('top',(200-(scrolled*.2))+'px');
+      $('.fish-9').css('top',(200-(scrolled*.4))+'px');
+    }
+  </script>
+</body>
+</html>
